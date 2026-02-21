@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Terminal</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/xterm/css/xterm.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <h1>Terminals</h1>
+          <button id="new-terminal" type="button">+</button>
+        </div>
+        <ul id="terminal-list"></ul>
+      </aside>
+
+      <section class="terminal-area">
+        <header class="terminal-header">
+          <span id="active-terminal-name"></span>
+        </header>
+        <div id="terminal"></div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/xterm/lib/xterm.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
